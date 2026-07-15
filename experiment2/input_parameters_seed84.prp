@@ -1,0 +1,7 @@
+numberOfProcesses=5
+staticPriority=0
+meanInterArrival=1
+meanCpuBurst=10
+meanIOBurst=5
+meanNumberBursts=3
+seed=84

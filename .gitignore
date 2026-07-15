@@ -1,0 +1,15 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Maven build files
+target/
+*.class
+*.jar
+
+# macOS
+.DS_Store
+
+# Logs
+*.log

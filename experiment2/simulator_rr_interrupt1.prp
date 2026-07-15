@@ -1,0 +1,4 @@
+scheduler=RRScheduler
+timeQuantum=10
+interruptTime=1
+timeLimit=10000

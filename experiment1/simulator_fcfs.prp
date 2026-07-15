@@ -1,0 +1,3 @@
+scheduler=FcfsScheduler
+timeLimit=1000
+interruptTime=0

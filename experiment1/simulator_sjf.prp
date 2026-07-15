@@ -1,0 +1,5 @@
+scheduler=SJFScheduler
+initialBurstEstimate=10
+alphaBurstEstimate=0.5
+timeLimit=1000
+interruptTime=1

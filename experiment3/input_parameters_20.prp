@@ -1,0 +1,7 @@
+numberOfProcesses=20
+staticPriority=0
+meanInterArrival=30
+meanCpuBurst=20
+meanIOBurst=20
+meanNumberBursts=6
+seed=31

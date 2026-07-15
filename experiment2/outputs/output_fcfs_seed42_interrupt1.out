@@ -1,0 +1,7 @@
+id	priority	createdTime	startedTime	terminatedTime	cpuTime	blockedTime	turnaroundTime	waitingTime	responseTime
+4	0	5	33	37	4	0	32	28	28
+3	0	3	27	65	17	1	62	44	24
+2	0	1	18	92	34	8	91	49	17
+5	0	7	38	107	23	5	100	72	31
+1	0	0	1	132	44	8	132	80	1
+0	0	0	0	132	-1	0	132	133	0
